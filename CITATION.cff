@@ -21,6 +21,6 @@ keywords:
   - formal verification
   - Lean 4
   - reproducible research
-license: MIT
+license: CC-BY-4.0
 version: 1.0.0
 date-released: "2026-12-25"

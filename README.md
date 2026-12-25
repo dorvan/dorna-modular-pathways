@@ -63,7 +63,7 @@ CI runs the full suite on every push, see the badge above.
 
 - **Author**: Ivan Dorna (Ivan Primo Dorna), [ORCID 0009-0000-4228-5081](https://orcid.org/0009-0000-4228-5081)
 - **Data deposits**: Zenodo records linked in [docs/DEPOSITS.md](docs/DEPOSITS.md)
-- **License**: code MIT (`LICENSE`); papers and data CC-BY-4.0, full
+- **License**: CC-BY-4.0 for the whole repository (`LICENSE`); fixtures reproduced from upstream deposit 23839724 remain MIT per their `LICENSE-data.txt`, full
   map in [docs/LICENSING.md](docs/LICENSING.md); per-deposit details in
   `*/verifica/ATTRIBUTION.md` and `LICENSE-data.txt`
 - **Terminology**: cross-paper glossary in [GLOSSARY.md](GLOSSARY.md)
