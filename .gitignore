@@ -1,0 +1,19 @@
+# build artifacts
+*.o
+*.olean
+*.ilean
+*.c
+*.hi
+
+# rust
+/target/
+
+# os
+.DS_Store
+Thumbs.db
+
+# editor
+*.swp
+*~
+.idea/
+.vscode/

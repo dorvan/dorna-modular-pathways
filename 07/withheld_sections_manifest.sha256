@@ -1,0 +1,31 @@
+# NumPath V005 - withheld application-layer sections commitment
+#
+# The frozen V005 specification comprises 17 deterministic sections.
+# This manifest commits the 13 application-layer sections withheld
+# from the public deposit (private symbol registry). The 4 public
+# arithmetic sections (dr9, dr9_canon, fib_mod9, pisano24) are
+# deposited in full and re-verified by the shipped vectors.
+#
+# Method: per-section SHA-256 over canonical JSON of the section
+# payload: json.dumps(value, sort_keys=True, separators=(',',':'),
+# ensure_ascii=False) encoded UTF-8. Section identifiers are
+# withheld; indices are assigned by ascending digest and carry
+# no information about the underlying names.
+#
+# Root digest: SHA-256 over the 13 section digests in section
+# order, each hex digest followed by a single LF.
+# root: 110db53f6a11bbfb57c8e2343453304332518b9c20d1e84e7b46cbfb5a9e19a8
+#
+0f6d33afd762840f197404e96864584ed48d0889bc4945d6c937ea0fe6729e51  section_01
+13f89bed75519c659760774170896806ad4e3b8fd05e6c38b0a2e236af7d61ed  section_02
+2b1a1a6e9bdcae1cf1ab8a7e9e5735f7da9bd036b35930ab5412d507fd24df90  section_03
+3219abbf396d9c999c0c067b8a7d7c2d359656e8065c0a0b4a125d37a6e7f4b3  section_04
+4424fdd83a29bc3777b22e98eccdd9c4b14e953410ad44dabc8e51aa55b8c7d3  section_05
+45fc2ecd442e312939f43b4d26878d1e6a0d6f03f739c8d28e546a5df29a9ca2  section_06
+5238830b6459ea6611e3999577d2505cab9fdae2533a8ba2cd4a0fe181001f4a  section_07
+66b9a6703092c2b5b557079a60a57da1f2cb9466cb674222e2cda4d9feaaca74  section_08
+a38781bd77533e1bf05e5122697f2b7f4a215e3f31e9de90e2869c5f1bc47df9  section_09
+af08dd62c65430ab3b9d69597398675f05a3134e6a3e31d3f41125edcb1449e7  section_10
+bb18d066e6a03f059e2cd6f398100c71964f32dcfdca12169bd222c4c70c9e46  section_11
+bf5c40424654166b9a5f6fdf6dc6ab23d6dd22afbcf1e4b3cc0f70ba0741944f  section_12
+d3371b6bf3ff529f3ea410248e9666c5f63d149d9a4fd25c5d8b2e8c6fb4efb2  section_13

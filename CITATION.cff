@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, data, or verification methodology, please cite it as below."
+type: software
+title: "Dorna Modular Pathways: verified arithmetic core and reproducibility kits"
+abstract: >-
+  Reproducible verification kits and Lean 4 certificates accompanying the
+  Confluence Z/9 paper series on Zenodo: modular arithmetic, digital roots,
+  residue classes and prime-gap statistics, with machine-checkable evidence.
+authors:
+  - family-names: Dorna
+    given-names: Ivan Primo
+    alias: Ivan Dorna
+    orcid: https://orcid.org/0009-0000-4228-5081
+repository-code: https://github.com/dorvan/dorna-modular-pathways
+keywords:
+  - Confluence Z/9
+  - modular arithmetic
+  - residue classes
+  - digital roots
+  - prime gaps
+  - formal verification
+  - Lean 4
+  - reproducible research
+license: MIT
+version: 1.0.0
+date-released: "2026-12-25"

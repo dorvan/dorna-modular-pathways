@@ -1,0 +1,7 @@
+# Line endings: LF everywhere, fixtures, scripts and proofs are
+# byte-sensitive (TSV fields, shebangs, Lean sources).
+* text=auto eol=lf
+
+# Binary assets
+*.pdf binary
+*.zip binary
