@@ -1,6 +1,6 @@
-SHA-256 digests — frozen elasticity predictions, q = 7, residue class a = 1
+SHA-256 digests: frozen elasticity predictions, q = 7, residue class a = 1
 Companion deposit for DOI 10.5281/zenodo.24287438
-Regenerated 2026-12-26 (UTC) — see README.md "Provenance of the predictions"
+Regenerated 2026-12-26 (UTC), see README.md "Provenance of the predictions"
 
 prediction_q7_eps_S23.json
 d56bc60798a4690324b1cab43104b318894174cd3bf7a612a504e448dcc2aabc

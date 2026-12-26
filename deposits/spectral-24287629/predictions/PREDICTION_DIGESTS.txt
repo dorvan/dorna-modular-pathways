@@ -1,0 +1,38 @@
+PREDICTION DIGESTS — deposit_spectral_companion (paper 24287629)
+=================================================================
+
+SHA-256 digests of the frozen prediction files shipped in this deposit:
+
+  prediction_spectrum_S29.json      673b56b27c051a5b15ee4070c2ed4de61bb20b1d816b2d0c1cba5e7a583224e9
+  prediction_spectrum_S29_rep.json  0df6763dc04818aa029876f6060daee7c56af0009ee989ea6f114b04b3e00eea
+
+Digests computed on the exact bytes shipped (canonical serialization:
+json.dumps(indent=1, sort_keys=True), UTF-8, LF endings; deterministic —
+re-running code/gen_predictions.py on the shipped inputs reproduces these
+bytes and digests exactly).
+
+PROVENANCE NOTE
+---------------
+The paper (sec. 4, blind protocol) quotes the original November digests,
+truncated:
+
+  prediction_spectrum_S29.json      SHA-256 43b74813...7104  (written 2026-11-12 00:57:17 UTC)
+  prediction_spectrum_S29_rep.json  SHA-256 5c4def9f...2da7   (written 2026-11-12 20:54:09 UTC)
+
+Those original byte streams are not recoverable: they were generated on
+a different machine and were never archived outside the November working
+directory. The files in this deposit are a faithful regeneration of the
+same content — the S29 model values (eps_s, p_s averaged over each run's
+u-range with matched-filter weight du/u, identical for every residue
+class a) and the verbatim predictions P1-P4 — produced by
+
+  gen_s29_params.py   (S29 model from N(k) tables + q7 prediction file)
+  gen_predictions.py  (this file pair)
+
+from the same model inputs, and their digests are the ones recorded above.
+The predictions themselves (values and statements) are what the paper's
+blind protocol froze; only the container serialization differs.
+
+Files:
+  prediction_spectrum_S29.json      model values for run A  ([1e6,1e10], u in [13.8155, 23.0259])
+  prediction_spectrum_S29_rep.json  model values for run B  ([1e8,1e11], u in [18.4207, 25.3284])

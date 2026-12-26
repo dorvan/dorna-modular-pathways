@@ -1,0 +1,148 @@
+{
+ "bands": [
+  [
+   10,
+   50
+  ],
+  [
+   50,
+   100
+  ],
+  [
+   100,
+   200
+  ],
+  [
+   200,
+   300
+  ],
+  [
+   300,
+   600
+  ],
+  [
+   600,
+   1000
+  ],
+  [
+   1000,
+   2000
+  ],
+  [
+   2000,
+   3000
+  ]
+ ],
+ "deposit": "deposit_spectral_companion",
+ "gap_class": "s = ((p'-p) mod 2q^2)/(2q), p' = next prime == p (mod q); class credited to start prime p",
+ "matched_filter_weight": "du/u",
+ "model": "S29",
+ "observable": "T_ba(w) = sum_{p==a(q)} log p p^{-1/2} w(log p) e^{-i w log p} - (1/phi(q)) int e^{u/2} w(u) e^{-i w u} du,  w = log p",
+ "paper": "The zeros of zeta and of the Dirichlet L-functions seen through the gap classes of consecutive primes (Zenodo 10.5281/zenodo.24287629)",
+ "predictions": {
+  "P1": "eps_hat_s(B) = eps_s29 for every q, a, s and every band B (frequency-independent transmission)",
+  "P2": "the same value on the lines of zeta and on those of each non-principal L(s,chi), i.e. after the character transform (4) applied to the R~_s and the T~_ba alike",
+  "P3": "the lines of T_ba at the zeros of Table 1 with equal heights and the phases chi(a) (for q=3: opposite signs of the L-lines in a=1 and a=2, equal signs of the zeta-lines)",
+  "P4": "the Cramer-in-class alternative eps_s^Cr excluded wherever it differs from S29 by more than the error"
+ },
+ "primary_band_gamma_le": 300,
+ "provenance": "Regenerated 2026-12-26 from the S29 model (prediction_q7_eps_S29.json of deposit 10.5281/zenodo.24287438 and N(k) tables of 10.5281/zenodo.23839724) via gen_s29_params.py + gen_predictions.py. The November digests quoted in the paper were truncated; original byte streams unrecoverable (see PREDICTION_DIGESTS.txt).",
+ "run": "B",
+ "u_range": [
+  18.420680743952367,
+  25.328436022934504
+ ],
+ "values": {
+  "3": {
+   "characters": {
+    "chi_3.2": "Legendre mod 3 (odd, real)",
+    "principal": "zeta zeros"
+   },
+   "classes": "s = ((p'-p) mod 18)/6, gap to next prime == p mod 3",
+   "eps_cramer": [
+    -0.17864859191071275,
+    0.14591822885297137,
+    -0.016365181528870752
+   ],
+   "eps_s29": [
+    -0.16910661242286462,
+    0.1197261842264919,
+    0.0010852365128722235
+   ],
+   "n_classes": 3,
+   "p_s29": [
+    0.27379671766332714,
+    0.3828123908894799,
+    0.34339088671468815
+   ]
+  },
+  "5": {
+   "characters": {
+    "chi_5.2/5.3": "complex pair, order 4",
+    "chi_5.4": "Legendre mod 5 (even, real)",
+    "principal": "zeta zeros"
+   },
+   "classes": "s = ((p'-p) mod 50)/10, gap to next prime == p mod 5",
+   "eps_cramer": [
+    -0.2959149376996496,
+    0.23063048186409535,
+    0.09899412697315914,
+    -0.032642227917777156,
+    -0.16427858280871338
+   ],
+   "eps_s29": [
+    -0.3625655441786343,
+    0.17064169091037035,
+    0.036965785499985755,
+    0.16313452024089742,
+    -0.23486744146638236
+   ],
+   "n_classes": 5,
+   "p_s29": [
+    0.13504461592976075,
+    0.251334080531029,
+    0.2061525390563873,
+    0.23566739012492616,
+    0.17180137435789686
+   ]
+  },
+  "7": {
+   "characters": {
+    "chi_7.2/7.4": "complex pair, order 3",
+    "chi_7.3/7.5": "complex pair, order 6",
+    "chi_7.6": "Legendre mod 7 (odd, real)",
+    "principal": "zeta zeros"
+   },
+   "classes": "s = ((p'-p) mod 98)/14, gap to next prime == p mod 7",
+   "eps_cramer": [
+    -0.42120874453240215,
+    0.30947403090780556,
+    0.18769356833443754,
+    0.06591310576106947,
+    -0.055867356812298485,
+    -0.17764781938566634,
+    -0.29942828195903454
+   ],
+   "eps_s29": [
+    -0.5105341537797822,
+    0.07852704782972209,
+    0.16653630368941424,
+    0.27582977098323264,
+    -0.19281230364712765,
+    -0.09105415726579874,
+    -0.13567784361704707
+   ],
+   "n_classes": 7,
+   "p_s29": [
+    0.08234358473673391,
+    0.16559580785119765,
+    0.16893916790025862,
+    0.19478456081713147,
+    0.11717963056202964,
+    0.13756180517129857,
+    0.13359543822884487
+   ]
+  }
+ },
+ "zero_reference": "zeros_T300.json (Table 1 of the paper, 2117 zeros, |gamma| <= 300)"
+}

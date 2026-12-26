@@ -1,4 +1,4 @@
-# Code and data companion — q = 7 gap classes modulo 98
+# Code and data companion: q = 7 gap classes modulo 98
 
 Companion deposit for the paper **"How the zeros of the L-functions enter the
 gap classes of the primes: a local = global test at q = 3, 5, 7"**

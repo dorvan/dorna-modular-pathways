@@ -32,14 +32,17 @@ Upload order used: `05 → 02 → 03 → 01 → 06 → 07 → 11 → 12 → 04`.
 | Dir / record | Companion of | Zenodo DOI (concept) | Latest version | Record |
 |---|---|---|---|---|
 | `deposits/q7-24287438/` | q = 7 data for [10.5281/zenodo.24287438](https://doi.org/10.5281/zenodo.24287438) (gap-class elasticities) | [10.5281/zenodo.25644233](https://doi.org/10.5281/zenodo.25644233) | [10.5281/zenodo.25645609](https://doi.org/10.5281/zenodo.25645609) | Cristoni, Dorna |
-| spectral deposit | spectral zeros data for [10.5281/zenodo.24287629](https://doi.org/10.5281/zenodo.24287629) | _pending, zeros computation in progress_ | — | Cristoni, Dorna |
+| `deposits/spectral-24287629/` | spectral zeros data for [10.5281/zenodo.24287629](https://doi.org/10.5281/zenodo.24287629) (zeros through gap classes) | [10.5281/zenodo.25646398](https://doi.org/10.5281/zenodo.25646398) | [10.5281/zenodo.25646457](https://doi.org/10.5281/zenodo.25646457) (v2; v1 [10.5281/zenodo.25646399](https://doi.org/10.5281/zenodo.25646399)) | Cristoni, Dorna |
 | R2 technical note | expanded proofs of Thm 3.1 + Prop 3.3 of [10.5281/zenodo.24287629](https://doi.org/10.5281/zenodo.24287629) | [10.5281/zenodo.25644374](https://doi.org/10.5281/zenodo.25644374) | [10.5281/zenodo.25645500](https://doi.org/10.5281/zenodo.25645500) | Dorna, Cristoni |
 
 Verification status at packaging time (all commands re-run
 2026-12-26): every `run.sh` exits 0; Lean files compile under 4.24.0
 and 4.34.1; `Nodes.lean` verified against Mathlib `d13f23b`;
 parity checkers report `OK 574 vectors`; `deposits/q7-24287438`
-SHA256SUMS verifies 19/19. Paper 07 ships
+SHA256SUMS verifies 19/19; `deposits/spectral-24287629` SHA256SUMS
+verifies 41/41 (zeros, sieve outputs spec, spectral/estimator/character
+results, frozen S29 predictions with digests, figures; the deposit
+README reproduces every number of paper 24287629). Paper 07 ships
 `withheld_sections_manifest.sha256` at the verification-zip root,
 closing the `../` reference in `golden_vectors.README.md`; the file
 is mirrored here at `07/withheld_sections_manifest.sha256`.
