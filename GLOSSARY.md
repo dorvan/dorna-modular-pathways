@@ -48,11 +48,11 @@ use; this file is the single lookup point for readers of the series.
 |---|---|
 | **NumPath** | Name of the research phrase for the numerical-path program; "abbreviates the research phrase and implies no affiliation with similarly named products" (paper 05 terminology note). |
 | **V001–V005** | Engine versions; V005 (Sep 2026) is the deterministic spec frozen in `golden_vectors.json` (paper 07); V003/V004 remain functional but unspecified here. |
-| **golden vectors** | Frozen expected outputs committed *before* cross-language runs, the falsifiability discipline of paper 07 (`verifica/golden_vectors.json`, 574 comparisons). |
+| **golden vectors** | Frozen expected outputs committed *before* cross-language runs, the falsifiability discipline of paper 07 (`verification/golden_vectors.json`, 574 comparisons). |
 | **`D_N`, `D_B`, `D_S`** | The three views of a path: numerical, binary (node indicator), symbolic (injective relabelling), paper 05 terminology section. |
 | **private symbol registry** | The project's internal symbolic-mapping layer; explicitly not deposited, referenced only as an IP boundary (papers 07, 11). The 13 withheld V005 application-layer sections are bound by `withheld_sections_manifest.sha256` (paper 07 deposit): per-section SHA-256 digests over canonical JSON under neutral indices, manifest root cited in paper 07 §5; identifiers never appear in public artifacts. |
 | **superior mapping layer** | The post-processing stage above the deterministic application layer, in testing and research, correlated with the certified computations. It produces the proprietary symbolic mappings; its current narrative endpoint is NLS. Named for its position over the core (papers 06–07, README). |
-| **application layer** | The deterministic spec sections above the arithmetic core: `vnrLevel`, `direction`, `flow`, `isTense`, cycle-structure, chain-dynamics, expansion, frequency-control, symbolic orientation. Partially private (internal project records); hosts the symbolic labels (papers 06–07, `verifica/` READMEs). |
+| **application layer** | The deterministic spec sections above the arithmetic core: `vnrLevel`, `direction`, `flow`, `isTense`, cycle-structure, chain-dynamics, expansion, frequency-control, symbolic orientation. Partially private (internal project records); hosts the symbolic labels (papers 06–07, `verification/` READMEs). |
 | **symbolic orientation** | The deterministic, sha256-derived orientation mechanism inside the V005 specification (paper 07 §3.3); deterministic by design, distinct from the proprietary symbolic mappings. |
 | **symbolic mappings** | The proprietary label/mapping contents produced by the superior mapping layer; identifiers and contents belong to the private symbol registry, not deposited (paper 07). |
 | **TTS layer** | Text-to-speech output stage; non-deterministic by design, excluded from every deposit's scope (paper 07 §5). |
@@ -65,7 +65,7 @@ use; this file is the single lookup point for readers of the series.
 | **kernel-checked / CERTAIN** | Lean 4 kernel verification: 0 errors, 0 `sorry`, standard axioms only (`propext`, `Classical.choice`, `Quot.sound`). Evidence level used across the series. |
 | **blind-test protocol** | The deposit-23839724 protocol: predictions hashed (SHA-256) before evaluation; replay verified in paper 03. |
 | **`errors_v2.py` / `errors_v2.json`** | Deposited analysis script and its output in 23839724; digest-verified in paper 03, reused in paper 01. |
-| **parity harness** | Independent Rust/Zig checkers re-deriving the arithmetic fixture (`OK 574 vectors`, paper 07 `verifica/parity/`). |
+| **parity harness** | Independent Rust/Zig checkers re-deriving the arithmetic fixture (`OK 574 vectors`, paper 07 `verification/parity/`). |
 | **`[DOC]` / `[INT]` / `[TEST]` / `[RIC]` / `?`** | Evidence markers of paper 11: public document / internal verified (git,file) / testimony / reconstructed / unverifiable. |
 | **author-side verification** | Checks run by the authors, not third-party peer review; stated explicitly in every paper's scope section. |
 

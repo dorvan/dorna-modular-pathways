@@ -1,10 +1,10 @@
-// strict.rs, verifica la fixture arithmetic.tsv (574 righe)
-// per le funzioni aritmetiche del nucleo deterministico NumPath.
-// Nessuna dipendenza esterna: `rustc --edition=2021 -O strict.rs`
+// parity_check.rs, checks the arithmetic.tsv fixture (574 rows)
+// for the arithmetic functions of the deterministic NumPath core.
+// No external dependencies: `rustc --edition=2021 -O parity_check.rs`
 use std::fs;
 
 fn dr9(x: i64) -> i64 {
-    // DR9: radice digitale di |x|; il segnaposto e' 9 (anche per x = 0).
+    // DR9: digital root of |x|; the placeholder is 9 (also for x = 0).
     let mut n = x.abs();
     if n == 0 { return 9; }
     while n > 9 { n = (n / 10) + (n % 10); }
@@ -12,13 +12,13 @@ fn dr9(x: i64) -> i64 {
 }
 
 fn dr9_canon(x: i64) -> i64 {
-    // dr9Canon: |x| mod 9 con rappresentante 0..8.
+    // dr9Canon: |x| mod 9 with representative 0..8.
     let r = x.abs() % 9;
     r
 }
 
 fn fib_mod9(n: usize) -> i64 {
-    // fib(0)=0, fib(1)=1; iterazione mod 9.
+    // fib(0)=0, fib(1)=1; iteration mod 9.
     if n == 0 { return 0; }
     let (mut a, mut b) = (0i64, 1i64);
     for _ in 1..n { let t = (a + b) % 9; a = b; b = t; }
@@ -26,7 +26,7 @@ fn fib_mod9(n: usize) -> i64 {
 }
 
 fn pisano24(n: usize) -> i64 {
-    // Periodo di Pisano mod 9 = 24: la tabella e' fib(i) mod 9, i = 0..23.
+    // Pisano period mod 9 = 24: the table is fib(i) mod 9, i = 0..23.
     fib_mod9(n)
 }
 

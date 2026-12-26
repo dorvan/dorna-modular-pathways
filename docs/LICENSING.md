@@ -6,16 +6,16 @@ license (CC-BY-4.0) that covers its full payload.
 
 | Asset | Location | License | Holder |
 |---|---|---|---|
-| Verification code (`*.rs`, `*.py`, `*.zig`, `*.sh`, `*.lean`) | `*/verifica/` | CC-BY-4.0 | Ivan Dorna (Ivan Primo Dorna) |
+| Verification code (`*.rs`, `*.py`, `*.zig`, `*.sh`, `*.lean`) | `*/verification/` | CC-BY-4.0 | Ivan Dorna (Ivan Primo Dorna) |
 | Papers (`paper.md`, `paper.pdf`) | Zenodo records (not in this repo) | CC-BY-4.0 | Ivan Dorna (Ivan Primo Dorna); paper 04 joint with Simone Cristoni (pending) |
-| Experimental data (`*.tsv`, `*.csv`, `*.json` results) | `*/verifica/` | CC-BY-4.0 | see per-deposit `ATTRIBUTION.md` |
-| Fixtures derived from upstream deposit 23839724 | `*/verifica/` | MIT (upstream reproduction) | Simone Cristoni, Ivan Dorna, see `ATTRIBUTION.md` |
+| Experimental data (`*.tsv`, `*.csv`, `*.json` results) | `*/verification/` | CC-BY-4.0 | see per-deposit `ATTRIBUTION.md` |
+| Fixtures derived from upstream deposit 23839724 | `*/verification/` | MIT (upstream reproduction) | Simone Cristoni, Ivan Dorna, see `ATTRIBUTION.md` |
 | Repo-level license | `LICENSE` | CC-BY-4.0 (applies to the whole repository) | Ivan Dorna (Ivan Primo Dorna) |
 | Repo documentation (`README.md`, `GLOSSARY.md`, `CITATION.cff`, `docs/`) | repo root | CC-BY-4.0 | Ivan Dorna (Ivan Primo Dorna) |
 
 ## Notes
 
-- The MIT texts inside `*/verifica/LICENSE-data.txt` intentionally
+- The MIT texts inside `*/verification/LICENSE-data.txt` intentionally
   reproduce the upstream code license of deposit Zenodo 23839724 for
   fixtures derived from it; they do not relicense other content (see
   each `ATTRIBUTION.md`).

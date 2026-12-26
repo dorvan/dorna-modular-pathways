@@ -15,7 +15,7 @@ independently re-runnable checks below.
 | `rust/` | `parity_check.rs` (strict: unique keys, exact domains, 3 fields) | arithmetic fixture (574 rows) |
 | `../Core.lean` | arithmetic-core extraction (`DornaPath`, `PathFibonacci`) | deterministic core, kernel-checked (see paper 06) |
 
-Fixture files at `verifica/` root: `golden_vectors.json` (public
+Fixture files at `verification/` root: `golden_vectors.json` (public
 arithmetic core, 4 sections, 574 comparisons), `arithmetic.tsv`
 (574 rows: dr9, dr9_canon, fib_mod9, pisano24). The complete
 application-layer specification is retained internally (private symbol

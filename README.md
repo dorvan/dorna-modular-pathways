@@ -19,7 +19,7 @@ This repository accompanies a series of nine papers deposited on
 Zenodo (see [docs/DEPOSITS.md](docs/DEPOSITS.md) for the deposit
 mapping). The manuscripts themselves are not part of this repository;
 each numbered directory ships the self-contained verification kit
-under `verifica/` that accompanies its deposit.
+under `verification/` that accompanies its deposit.
 
 ## What is verified, and how
 
@@ -49,12 +49,12 @@ not a claimed result. Each paper states its verification boundary.
 
 ## Reproduce
 
-Every kit ships a `verifica/run.sh`. Requirements: `rustc`, `python3`;
+Every kit ships a `verification/run.sh`. Requirements: `rustc`, `python3`;
 `lean` (4.24.0 via elan) for the certificate files; a Mathlib checkout for
 paper 02 only; `zig` for the parity kit of paper 07.
 
 ```sh
-cd 05/verifica && sh run.sh     # one example, see each README.md
+cd 05/verification && sh run.sh     # one example, see each README.md
 ```
 
 CI runs the full suite on every push, see the badge above.
@@ -65,7 +65,7 @@ CI runs the full suite on every push, see the badge above.
 - **Data deposits**: Zenodo records linked in [docs/DEPOSITS.md](docs/DEPOSITS.md)
 - **License**: CC-BY-4.0 for the whole repository (`LICENSE`); fixtures reproduced from upstream deposit 23839724 remain MIT per their `LICENSE-data.txt`, full
   map in [docs/LICENSING.md](docs/LICENSING.md); per-deposit details in
-  `*/verifica/ATTRIBUTION.md` and `LICENSE-data.txt`
+  `*/verification/ATTRIBUTION.md` and `LICENSE-data.txt`
 - **Terminology**: cross-paper glossary in [GLOSSARY.md](GLOSSARY.md)
 
 ## Status

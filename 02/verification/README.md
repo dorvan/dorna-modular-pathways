@@ -16,7 +16,6 @@ v4 (Zenodo 23421625)".
   outside the formalized boundary.
 - `errors_v2_deposited.json`, reproduction output for deposit
   Zenodo 23839724 (1066 values).
-- `arithmetic.tsv`, shared arithmetic fixture (574 rows).
 
 ## Toolchain
 

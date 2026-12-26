@@ -36,20 +36,20 @@ jobs:
           # 04 is excluded: joint draft pending review (not yet public)
           for d in 01 03 05 06 07; do
             echo "=== $d ==="
-            (cd "$d/verifica" && PATH="$HOME/.elan/bin:$HOME/.local/zig:$PATH" sh run.sh)
+            (cd "$d/verification" && PATH="$HOME/.elan/bin:$HOME/.local/zig:$PATH" sh run.sh)
           done
 
       - name: Parity kit: Zig implementation (paper 07)
         run: |
-          cd 07/verifica/parity/zig
+          cd 07/verification/parity/zig
           zig run parity_check.zig
 
       - name: Parity kit: Rust implementation (paper 07)
         run: |
-          cd 07/verifica/parity/rust
+          cd 07/verification/parity/rust
           rustc --edition=2021 -O parity_check.rs -o /tmp/parity_check
           /tmp/parity_check ../../arithmetic.tsv
 
   # Paper 02 requires a Mathlib checkout at the pinned revision
   # (d13f23b723b8a846827a245b89c10fc7d3f11612), too heavy for CI.
-  # Run locally: export MATHLIB=/path/to/mathlib && cd 02/verifica && sh run.sh
+  # Run locally: export MATHLIB=/path/to/mathlib && cd 02/verification && sh run.sh

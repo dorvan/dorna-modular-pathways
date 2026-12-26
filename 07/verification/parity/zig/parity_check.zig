@@ -1,16 +1,17 @@
-// parity_check.zig, verifica la fixture arithmetic.tsv (574 righe)
-// per le funzioni aritmetiche del nucleo deterministico NumPath.
-// La fixture e' incorporata a compile-time con @embedFile (stessa
-// tecnica di verify.rs con include_str!): il file depositato
-// la copia locale arithmetic_fixture.tsv (byte-identica a ../../arithmetic.tsv) incorporata.
-// Uso: zig run parity_check.zig     (o: zig build-exe parity_check.zig)
-// Nessuna dipendenza esterna (solo std).
+// parity_check.zig, checks the arithmetic.tsv fixture (574 rows)
+// for the arithmetic functions of the deterministic NumPath core.
+// The fixture is embedded at compile time with @embedFile (same
+// technique as verify.rs with include_str!): the deposited
+// arithmetic_fixture.tsv is a local copy, byte-identical to
+// ../../arithmetic.tsv.
+// Usage: zig run parity_check.zig     (or: zig build-exe parity_check.zig)
+// No external dependencies (std only).
 const std = @import("std");
 
 const fixture = @embedFile("arithmetic_fixture.tsv");
 
 fn dr9(x: i64) i64 {
-    // DR9: radice digit ale di |x|; il segnaposto e' 9 (anche per x = 0).
+    // DR9: digital root of |x|; the placeholder is 9 (also for x = 0).
     var n = if (x < 0) -x else x;
     if (n == 0) return 9;
     while (n > 9) n = @divTrunc(n, 10) + @mod(n, 10);
@@ -18,13 +19,13 @@ fn dr9(x: i64) i64 {
 }
 
 fn dr9Canon(x: i64) i64 {
-    // dr9Canon: |x| mod 9 con rappresentante 0..8.
+    // dr9Canon: |x| mod 9 with representative 0..8.
     const a = if (x < 0) -x else x;
     return @mod(a, 9);
 }
 
 fn fibMod9(n: usize) i64 {
-    // fib(0)=0, fib(1)=1; iterazione mod 9.
+    // fib(0)=0, fib(1)=1; iteration mod 9.
     if (n == 0) return 0;
     var a: i64 = 0;
     var b: i64 = 1;
@@ -38,7 +39,7 @@ fn fibMod9(n: usize) i64 {
 }
 
 fn pisano24(n: usize) i64 {
-    // Periodo di Pisano mod 9 = 24: la tabella e' fib(i) mod 9, i = 0..23.
+    // Pisano period mod 9 = 24: the table is fib(i) mod 9, i = 0..23.
     return fibMod9(n);
 }
 

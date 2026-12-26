@@ -8,6 +8,6 @@ upstream prime dataset is deposit Zenodo 23839724 (Cristoni and Dorna,
 code+data), used as input; the statistical outputs deposited here are
 new contributions of this work.
 
-`controllo.txt` is the recorded output of the exploratory Monte Carlo
-check (`controllo.py`, seed 20261224, 5,000 samples per model); its last
+`mc_check.txt` is the recorded output of the exploratory Monte Carlo
+check (`mc_check.py`, seed 20261224, 5,000 samples per model); its last
 digits can vary across platforms.

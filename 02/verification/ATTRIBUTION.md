@@ -1,0 +1,4 @@
+# Data provenance
+Counts, model values and the deposited v2 reference come from Simone Cristoni and Ivan Dorna, code and data for Gaps modulo 2q² between consecutive primes of a residue class modulo q, https://doi.org/10.5281/zenodo.23839724. The source README distinguishes data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) from code under MIT. LICENSE-data.txt reproduces the upstream code license despite the inherited filename. It does not relicense other content.
+
+errors_v2_deposited.json is the deposited reproduction output for the upstream v2 diagnostic (1,066 values, Zenodo 23839724). The Lean sources, VERIFICATION-REPORT.md and the remainder of this kit are original contributions of this work. New contributions in this deposit are licensed CC-BY-4.0, consistent with the deposit record.
