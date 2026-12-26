@@ -15,7 +15,7 @@ kit that accompanies its deposit. Companion data deposits live under
 | 01 | Observed Partition Statistics and Effective-Dof Diagnostics for Gap-Class Fluctuations | [10.5281/zenodo.25644222](https://doi.org/10.5281/zenodo.25644222) | Dorna, Cristoni |
 | 02 | Lean 4 Formalization and Statement-Level Audit of Cristoni–Cristoni v4 | [10.5281/zenodo.25644218](https://doi.org/10.5281/zenodo.25644218) | Dorna |
 | 06 | Certified Deterministic Core: Lean 4 Formalization of Modular Digital Paths | [10.5281/zenodo.25644224](https://doi.org/10.5281/zenodo.25644224) | Dorna |
-| 07 | NumPath V005: Golden-Vector Specification and Three-Language Parity | [10.5281/zenodo.25644226](https://doi.org/10.5281/zenodo.25644226) | Dorna |
+| 07 | NumPath V005: Golden-Vector Specification and Three-Language Parity | [10.5281/zenodo.25644225](https://doi.org/10.5281/zenodo.25644225) (concept; v2 = [10.5281/zenodo.25644810](https://doi.org/10.5281/zenodo.25644810)) | Dorna |
 | 11 | Parallel and Temporally Offset Research Paths on the Z/9 Substrate: A Documented Convergence Timeline (2022–2026) | [10.5281/zenodo.25644228](https://doi.org/10.5281/zenodo.25644228) | Dorna |
 | 12 | Confluence Z/9: Documented Convergence of Prime-Correlation Research on the Modular Substrate, with Kernel-Checked Verification | [10.5281/zenodo.25644230](https://doi.org/10.5281/zenodo.25644230) | Dorna, Cristoni |
 | 04 | Corrigendum to 'How the zeros of the L-functions enter the gap classes of consecutive primes in a residue class' | [10.5281/zenodo.25644232](https://doi.org/10.5281/zenodo.25644232) | Dorna, Cristoni |
@@ -34,7 +34,10 @@ Verification status at packaging time (all commands re-run
 2026-12-26): every `run.sh` exits 0; Lean files compile under 4.24.0
 and 4.34.1; `Nodes.lean` verified against Mathlib `d13f23b`;
 parity checkers report `OK 574 vectors`; `deposits/q7-24287438`
-SHA256SUMS verifies 19/19.
+SHA256SUMS verifies 19/19. Paper 07 v2 (Zenodo 25644810) ships
+`withheld_sections_manifest.sha256` at the verification-zip root,
+closing the `../` reference in `golden_vectors.README.md`; the file
+is mirrored here at `07/withheld_sections_manifest.sha256`.
 
 Prior related deposits cited by this series:
 
