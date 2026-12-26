@@ -26,7 +26,7 @@ Upload order used: `05 → 02 → 03 → 01 → 06 → 07 → 11 → 12 → 04`.
 
 | Dir / record | Companion of | Zenodo DOI | Record |
 |---|---|---|---|
-| `deposits/q7-24287438/` | q = 7 data for [10.5281/zenodo.24287438](https://doi.org/10.5281/zenodo.24287438) (gap-class elasticities) | [10.5281/zenodo.25644233](https://doi.org/10.5281/zenodo.25644233) (concept; v1 = [10.5281/zenodo.25644234](https://doi.org/10.5281/zenodo.25644234), v2 = [10.5281/zenodo.25645209](https://doi.org/10.5281/zenodo.25645209)) | Cristoni, Dorna |
+| `deposits/q7-24287438/` | q = 7 data for [10.5281/zenodo.24287438](https://doi.org/10.5281/zenodo.24287438) (gap-class elasticities) | [10.5281/zenodo.25644233](https://doi.org/10.5281/zenodo.25644233) (concept; v1 = [10.5281/zenodo.25644234](https://doi.org/10.5281/zenodo.25644234), v2 = [10.5281/zenodo.25645209](https://doi.org/10.5281/zenodo.25645209), v3 = [10.5281/zenodo.25645243](https://doi.org/10.5281/zenodo.25645243)) | Cristoni, Dorna |
 | spectral deposit | spectral zeros data for [10.5281/zenodo.24287629](https://doi.org/10.5281/zenodo.24287629) | _pending, zeros computation in progress_ | Cristoni, Dorna |
 | R2 technical note | expanded proofs of Thm 3.1 + Prop 3.3 of [10.5281/zenodo.24287629](https://doi.org/10.5281/zenodo.24287629) | [10.5281/zenodo.25644375](https://doi.org/10.5281/zenodo.25644375) | Dorna, Cristoni |
 
@@ -38,11 +38,13 @@ SHA256SUMS verifies 19/19. Paper 07 v2 (Zenodo 25644810) ships
 `withheld_sections_manifest.sha256` at the verification-zip root,
 closing the `../` reference in `golden_vectors.README.md`; the file
 is mirrored here at `07/withheld_sections_manifest.sha256`.
-q7 companion v2 (Zenodo 25645209) adds the standalone paper PDF
+q7 companion v2 (Zenodo 25645209) added the standalone paper PDF
 `local-global-zeros-gaps-preprint.pdf` (sha256
 `3de08761f4f0d6e99f7c6f1beeafcbc54b9607182dab8d8f22f39ed6bdaa2733`),
 mirrored at `deposits/q7-24287438/local-global-zeros-gaps-preprint.pdf`;
-the zip contents and their SHA256SUMS are unchanged.
+v3 (Zenodo 25645243) is identical in files and adds the PDF to the
+description's contents list. The zip contents and their SHA256SUMS
+are unchanged across all versions.
 
 Prior related deposits cited by this series:
 
