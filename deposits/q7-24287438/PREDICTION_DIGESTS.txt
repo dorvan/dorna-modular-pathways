@@ -1,0 +1,22 @@
+SHA-256 digests — frozen elasticity predictions, q = 7, residue class a = 1
+Companion deposit for DOI 10.5281/zenodo.24287438
+Regenerated 2026-12-26 (UTC) — see README.md "Provenance of the predictions"
+
+prediction_q7_eps_S23.json
+d56bc60798a4690324b1cab43104b318894174cd3bf7a612a504e448dcc2aabc
+
+prediction_q7_eps_S29.json
+79675708dfa14bfbdca54336f3dcd057c4f31db15a8bd89e3c23b565fc50aa2b
+
+NOTE ON THE ORIGINAL DIGESTS
+The paper records truncated digests of the original files:
+  S23: 23cc58b4...fef3f7  (recorded 2026-11-01 05:09:30 UTC)
+  S29: 141bf1dd...52998e  (recorded 2026-11-01 05:17:26 UTC)
+The original file bytes are not recoverable.  The predictions shipped here
+are regenerated from the model definitions (eqs. (5) and (7) of the paper)
+and reproduce every published number that depends on them:
+  * Table 5 frozen S29 column: max |diff| = 0.00049 (print precision 1e-3)
+  * max |S23 - S29| = 0.0020, matching the paper's "less than 0.002"
+  * identity sum_s p_s eps_s = 0 holds to 1e-4 (K = 60 truncation)
+A byte-level match to the truncated digests cannot be excluded or confirmed;
+the scientific content is verified against the published tables.

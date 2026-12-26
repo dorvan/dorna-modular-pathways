@@ -28,6 +28,7 @@ under `verification/` that accompanies its deposit.
 | 01 | covariance / effective-dof diagnostics on prime-gap classes | Rust + Python checks on deposited fixtures |
 | 02 | Lean 4 + Mathlib formalization of Cristoni–Cristoni v4 elementary results | kernel-checked `.lean` (needs Mathlib checkout) |
 | 03 | replay audit of archived predictions (Zenodo 23839724) | Rust check + deposited reference JSON |
+| 04 | corrigendum: conditional spacing law vs geometric limit | Rust + Python checks on deposited fixtures |
 | 05 | order-invariance experiments on modular paths | Python + Rust + `Substrate.lean` |
 | 06 | deterministic core of the path engine | Lean 4 certificates (0 `sorry`, standard axioms) |
 | 07 | golden-vector parity across implementations | Rust ×3, Python ×3, Zig, negative controls, `Core.lean` |
@@ -59,6 +60,11 @@ cd 05/verification && sh run.sh     # one example, see each README.md
 
 CI runs the full suite on every push, see the badge above.
 
+Companion data deposits (q = 7 windows, spectral zeros) live under
+[`deposits/`](deposits/) and mirror the Zenodo companion records;
+each carries its own `SHA256SUMS`. Every record of the series (papers, corrigendum, companion
+deposits and the R2 technical note) is listed with its DOI in [docs/DEPOSITS.md](docs/DEPOSITS.md).
+
 ## Provenance and identifiers
 
 - **Author**: Ivan Dorna (Ivan Primo Dorna), [ORCID 0009-0000-4228-5081](https://orcid.org/0009-0000-4228-5081)
@@ -70,5 +76,6 @@ CI runs the full suite on every push, see the badge above.
 
 ## Status
 
-Preprints under deposition. Paper 04 is intentionally absent pending
-joint review. Cite via [`CITATION.cff`](CITATION.cff).
+Preprints deposited on Zenodo with reserved DOIs (see
+[docs/DEPOSITS.md](docs/DEPOSITS.md)); publication follows the order
+listed there. Cite via [`CITATION.cff`](CITATION.cff).

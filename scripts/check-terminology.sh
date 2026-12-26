@@ -8,7 +8,9 @@ fail=0
 report() { echo "FAIL: $1"; fail=1; }
 
 # Tracked files, excluding this script (it contains the patterns as literals)
-files=$(git ls-files | grep -v '^scripts/check-terminology.sh$')
+# and deposits/ (byte-exact mirrors of Zenodo records, pinned by SHA256SUMS;
+# house style does not apply to frozen deposit artifacts)
+files=$(git ls-files | grep -v '^scripts/check-terminology.sh$' | grep -v '^deposits/')
 
 # Patterns that must never appear in the public corpus.
 # em-dash (house rule: commas, never em-dash)

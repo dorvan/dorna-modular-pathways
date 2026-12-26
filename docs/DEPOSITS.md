@@ -3,31 +3,43 @@
 Each paper of the Confluence Z/9 series is deposited on Zenodo as an
 independent record with its own DOI; the manuscripts are not part of
 this repository. Each numbered directory here ships the verification
-kit that accompanies its deposit. Fill in the DOIs after upload.
+kit that accompanies its deposit. Companion data deposits live under
+`deposits/`.
 
-| Dir | Paper (short title) | Zenodo DOI | arXiv |
+## Papers
+
+| Dir | Paper (short title) | Zenodo DOI | Record |
 |---|---|---|---|
-| 05 | Numerical Pathways in Residue Classes: What survives a change of order? | _pending_ | planned (math.NT) |
-| 03 | Computational Reproducibility Report: Digest-Verified Blind-Test Protocol | _pending_ |  |
-| 01 | Observed Partition Statistics and Effective-Dof Diagnostics for Gap-Class Fluctuations | _pending_ |  |
-| 02 | Lean 4 Formalization and Statement-Level Audit of Cristoni–Cristoni v4 | _pending_ |  |
-| 06 | Certified Deterministic Core: Lean 4 Formalization of Modular Digital Paths | _pending_ | planned (cs.LO) |
-| 07 | NumPath V005: Golden-Vector Specification and Three-Language Parity | _pending_ |  |
-| 11 | Parallel and Temporally Offset Research Paths on the Z/9 Substrate: A Documented Convergence Timeline (2022–2026) | _pending_ |  |
-| 12 | Confluence Z/9: Documented Convergence of Prime-Correlation Research on the Modular Substrate, with Kernel-Checked Verification | _pending_ |  |
-| 04 | _joint draft, pending review, not yet deposited_ | _pending_ |  |
+| 05 | Numerical Pathways in Residue Classes: What survives a change of order? | [10.5281/zenodo.25644173](https://doi.org/10.5281/zenodo.25644173) | Dorna |
+| 03 | Computational Reproducibility Report: Digest-Verified Blind-Test Protocol | [10.5281/zenodo.25644220](https://doi.org/10.5281/zenodo.25644220) | Dorna, Cristoni |
+| 01 | Observed Partition Statistics and Effective-Dof Diagnostics for Gap-Class Fluctuations | [10.5281/zenodo.25644222](https://doi.org/10.5281/zenodo.25644222) | Dorna, Cristoni |
+| 02 | Lean 4 Formalization and Statement-Level Audit of Cristoni–Cristoni v4 | [10.5281/zenodo.25644218](https://doi.org/10.5281/zenodo.25644218) | Dorna |
+| 06 | Certified Deterministic Core: Lean 4 Formalization of Modular Digital Paths | [10.5281/zenodo.25644224](https://doi.org/10.5281/zenodo.25644224) | Dorna |
+| 07 | NumPath V005: Golden-Vector Specification and Three-Language Parity | [10.5281/zenodo.25644226](https://doi.org/10.5281/zenodo.25644226) | Dorna |
+| 11 | Parallel and Temporally Offset Research Paths on the Z/9 Substrate: A Documented Convergence Timeline (2022–2026) | [10.5281/zenodo.25644228](https://doi.org/10.5281/zenodo.25644228) | Dorna |
+| 12 | Confluence Z/9: Documented Convergence of Prime-Correlation Research on the Modular Substrate, with Kernel-Checked Verification | [10.5281/zenodo.25644230](https://doi.org/10.5281/zenodo.25644230) | Dorna, Cristoni |
+| 04 | Corrigendum to 'How the zeros of the L-functions enter the gap classes of consecutive primes in a residue class' | [10.5281/zenodo.25644232](https://doi.org/10.5281/zenodo.25644232) | Dorna, Cristoni |
 
-Upload order: `05 → 03 → 01 → 02 → 06 → 07 → 11 → 12`, then `04` separately.
+Upload order used: `05 → 02 → 03 → 01 → 06 → 07 → 11 → 12 → 04`.
+
+## Companion deposits and notes
+
+| Dir / record | Companion of | Zenodo DOI | Record |
+|---|---|---|---|
+| `deposits/q7-24287438/` | q = 7 data for [10.5281/zenodo.24287438](https://doi.org/10.5281/zenodo.24287438) (gap-class elasticities) | [10.5281/zenodo.25644234](https://doi.org/10.5281/zenodo.25644234) | Cristoni, Dorna |
+| spectral deposit | spectral zeros data for [10.5281/zenodo.24287629](https://doi.org/10.5281/zenodo.24287629) | _pending, zeros computation in progress_ | Cristoni, Dorna |
+| R2 technical note | expanded proofs of Thm 3.1 + Prop 3.3 of [10.5281/zenodo.24287629](https://doi.org/10.5281/zenodo.24287629) | [10.5281/zenodo.25644375](https://doi.org/10.5281/zenodo.25644375) | Dorna, Cristoni |
 
 Verification status at packaging time (all commands re-run
 2026-12-26): every `run.sh` exits 0; Lean files compile under 4.24.0
 and 4.34.1; `Nodes.lean` verified against Mathlib `d13f23b`;
-parity checkers report `OK 574 vectors`.
+parity checkers report `OK 574 vectors`; `deposits/q7-24287438`
+SHA256SUMS verifies 19/19.
 
 Prior related deposits cited by this series:
 
-- `10.5281/zenodo.23421625`, Cristoni–Cristoni v4 (statement source, paper 02)
-- `10.5281/zenodo.23839724`, prime-gap dataset audited by papers 01/03
-- `10.5281/zenodo.23839918`, earlier preprint of the series
-- `10.5281/zenodo.11372248`, related concept record
-- `10.5281/zenodo.24287438`, `10.5281/zenodo.24287629`, dataset deposits (paper 04 corrigendum target)
+- [`10.5281/zenodo.23421625`](https://doi.org/10.5281/zenodo.23421625), Cristoni–Cristoni v4 (statement source, paper 02)
+- [`10.5281/zenodo.23839724`](https://doi.org/10.5281/zenodo.23839724), prime-gap dataset audited by papers 01/03
+- [`10.5281/zenodo.23839918`](https://doi.org/10.5281/zenodo.23839918), earlier preprint of the series
+- [`10.5281/zenodo.11372248`](https://doi.org/10.5281/zenodo.11372248), related concept record (redirects to 23421625)
+- [`10.5281/zenodo.24287438`](https://doi.org/10.5281/zenodo.24287438), [`10.5281/zenodo.24287629`](https://doi.org/10.5281/zenodo.24287629), November papers (corrigendum 04 and companion-deposit targets)
