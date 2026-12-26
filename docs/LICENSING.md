@@ -7,7 +7,7 @@ license (CC-BY-4.0) that covers its full payload.
 | Asset | Location | License | Holder |
 |---|---|---|---|
 | Verification code (`*.rs`, `*.py`, `*.zig`, `*.sh`, `*.lean`) | `*/verification/` | CC-BY-4.0 | Ivan Dorna (Ivan Primo Dorna) |
-| Papers (`paper.md`, `paper.pdf`) | Zenodo records (not in this repo) | CC-BY-4.0 | Ivan Dorna (Ivan Primo Dorna); paper 04 joint with Simone Cristoni (pending) |
+| Papers (descriptive `NN-slug.md` / `NN-slug.pdf` pairs) | Zenodo records (not in this repo) | CC-BY-4.0 | Ivan Dorna (Ivan Primo Dorna); paper 04 joint with Simone Cristoni (pending) |
 | Experimental data (`*.tsv`, `*.csv`, `*.json` results) | `*/verification/` | CC-BY-4.0 | see per-deposit `ATTRIBUTION.md` |
 | Fixtures derived from upstream deposit 23839724 | `*/verification/` | MIT (upstream reproduction) | Simone Cristoni, Ivan Dorna, see `ATTRIBUTION.md` |
 | Repo-level license | `LICENSE` | CC-BY-4.0 (applies to the whole repository) | Ivan Dorna (Ivan Primo Dorna) |

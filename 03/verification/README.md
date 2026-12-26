@@ -6,7 +6,7 @@ The Rust check uses supplied model values and counts. Expect totals 7.367423 and
 across deposits 01, 03 and 06 by design so each Zenodo record stays
 self-contained.
 
-From this directory run sh run.sh with the listed tools installed, or run the relevant steps below in one shell after setting tmp=$(mktemp -d). The review build has not compiled the supplied Rust or Lean sources. Keep version logs and inspect axiom dependencies.
+From this directory run sh run.sh with the listed tools installed, or run the relevant steps below in one shell after setting tmp=$(mktemp -d). The supplied Rust and Lean sources compile and pass under rustc (edition 2021) and Lean 4.24.0 as of 2026-12-26. Keep version logs and inspect axiom dependencies.
 
     rustc --edition=2021 -C overflow-checks=yes -O verify.rs -o "$tmp/verify"
     "$tmp/verify"
