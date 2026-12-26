@@ -31,7 +31,7 @@ Upload order used: `05 → 02 → 03 → 01 → 06 → 07 → 11 → 12 → 04`.
 
 | Dir / record | Companion of | Zenodo DOI (concept) | Latest version | Record |
 |---|---|---|---|---|
-| `deposits/q7-24287438/` | q = 7 data for [10.5281/zenodo.24287438](https://doi.org/10.5281/zenodo.24287438) (gap-class elasticities) | [10.5281/zenodo.25644233](https://doi.org/10.5281/zenodo.25644233) | [10.5281/zenodo.25645501](https://doi.org/10.5281/zenodo.25645501) | Cristoni, Dorna |
+| `deposits/q7-24287438/` | q = 7 data for [10.5281/zenodo.24287438](https://doi.org/10.5281/zenodo.24287438) (gap-class elasticities) | [10.5281/zenodo.25644233](https://doi.org/10.5281/zenodo.25644233) | [10.5281/zenodo.25645609](https://doi.org/10.5281/zenodo.25645609) | Cristoni, Dorna |
 | spectral deposit | spectral zeros data for [10.5281/zenodo.24287629](https://doi.org/10.5281/zenodo.24287629) | _pending, zeros computation in progress_ | — | Cristoni, Dorna |
 | R2 technical note | expanded proofs of Thm 3.1 + Prop 3.3 of [10.5281/zenodo.24287629](https://doi.org/10.5281/zenodo.24287629) | [10.5281/zenodo.25644374](https://doi.org/10.5281/zenodo.25644374) | [10.5281/zenodo.25645500](https://doi.org/10.5281/zenodo.25645500) | Dorna, Cristoni |
 
@@ -48,10 +48,12 @@ q7 companion ships the standalone paper PDF
 `3de08761f4f0d6e99f7c6f1beeafcbc54b9607182dab8d8f22f39ed6bdaa2733`),
 mirrored at `deposits/q7-24287438/local-global-zeros-gaps-preprint.pdf`;
 the zip contents and their SHA256SUMS are unchanged across all
-versions. Note: that PDF is the Cristoni–Dorna preprint itself and
-still contains two em-dashes inside bibliography titles (references
-[2]–[3]); the LaTeX source is not part of this repository, so the fix
-belongs to the authors' next revision.
+versions. The record also ships `README.md` at top level (same bytes
+as the mirrored copy). Note: that PDF is byte-identical to
+`local_global_preprint.pdf` on Zenodo 24287438, the paper this deposit
+accompanies, and still contains two em-dashes inside bibliography
+titles (references [2]–[3]); the LaTeX source is not part of this
+repository, so the fix belongs to the authors' next revision.
 
 Prior related deposits cited by this series:
 
